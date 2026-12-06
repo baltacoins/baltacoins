@@ -3,31 +3,34 @@
 Google Play Console'da "Mağaza varlığı" (Store presence) → "Ana mağaza listesi"
 (Main store listing) bölümüne aynen kopyala-yapıştır yapabilirsin.
 
+## Varsayılan dil: Türkçe (tr-TR) — 6 Aralık 2026'dan beri
+Önceden varsayılan en-US idi ve içinde Türkçe metin vardı; Türkçe aramalarda eşleşmeyi zayıflatıyordu.
+
 ## Uygulama adı (max 30 karakter)
 ```
-Espresso Blok
+Espresso Blok: Barista Oyunu
 ```
 
 ## Kısa açıklama (max 80 karakter)
 ```
-Barista oyunu: espresso, latte, cappuccino tariflerini bloklarla öğren!
+Kahve tarifleri oyunu: latte, cappuccino ve 37 tarifi bloklarla öğren!
 ```
-(71 karakter — sürüm 1.2, 26 Kasım 2026)
+(70 karakter — 6 Aralık 2026)
 
 ## Tam açıklama (max 4000 karakter)
 ```
-Espresso Blok, gerçek barista tariflerini blok dizme oyunuyla öğreten bir kahve eğitim oyunu. Espresso, süt, köpük, su ve süslemeyi doğru sırada ve doğru oranda üst üste koy; latte ile cappuccino arasındaki farkı ezberlemeden, oynayarak öğren.
+Espresso Blok, gerçek kahve tariflerini blok dizerek öğreten bir barista oyunu ve kahve eğitimi uygulaması. Espresso, süt, köpük, su ve süslemeyi doğru sırada ve doğru oranda üst üste koy; latte ile cappuccino arasındaki farkı ezberlemeden, oynayarak öğren.
 
 ☕ NASIL OYNANIR?
 Fişteki siparişi oku, blokları tabandan başlayarak sırayla ekle. Her blok bir malzeme; yüksekliği miktarını, sırası tarifi gösterir. İlk açılışta kısa bir tanıtım nasıl oynanacağını adım adım anlatır.
 
 📖 37 GERÇEK KAHVE TARİFİ
-Single ve double espresso, ristretto, lungo, americano, cortado, flat white, latte, cappuccino, latte macchiato, mocha, affogato ve buzlu kahveler… Her tarif baristaların kullandığı ölçülerle: kaç ml süt, kaç doz espresso, kaç kalori.
+Single ve double espresso, ristretto, lungo, americano, long black, cortado, flat white, latte, cappuccino, latte macchiato, mocha, affogato ve buzlu kahveler (iced latte, iced americano)… Her tarif baristaların kullandığı ölçülerle: kaç ml süt, kaç doz espresso, kaç kalori.
 
 🎮 OYUN MODLARI
 • Oyun: siparişi doğru kur, kombo yap, seviye atla
 • Cafe: istasyon seç, parçaya dokun, siparişi hazırla
-• Tarif Kitabı: tüm tarifleri katman katman incele
+• Tarif Kitabı: tüm kahve tariflerini katman katman incele
 • Bu Ne?: bloklara bak, içeceği tahmin et
 • Yarış: 60 saniyede kaç tarif kurabilirsin?
 • Kendi Tarifin: serbest modda kendi karışımını tasarla ve kaydet
@@ -35,35 +38,39 @@ Single ve double espresso, ristretto, lungo, americano, cortado, flat white, lat
 🏅 SEVİYELER VE ROZETLER
 Kahveci olarak başla, doğru tariflerle Barista'ya, oradan Gurme'ye yüksel. Rozetleri topla, kombo ve yarış rekorlarını kır.
 
+🎓 KİMLER İÇİN?
+Barista olmaya hazırlananlar, barista eğitimi alanlar, kafe çalışanları ve eğitmenleri, ev barista ekipmanı alan kahve meraklıları ve espresso bazlı içecekleri eğlenceli bir şekilde öğrenmek isteyen herkes için. Kafelerde müşteri beklerken oynanan bir kahve oyunu olarak da kullanılabilir.
+
 🌙 RAHAT KULLANIM
 • Açık, koyu ya da otomatik tema
 • Büyük yazılar ve dokunma alanları
 • Ayarlar'dan uygulamayı arkadaşlarınla paylaş, öneri ve hata bildirimlerini doğrudan bize gönder
-
-🎓 KİMLER İÇİN?
-Barista olmaya hazırlananlar, kafe çalışanları ve eğitmenleri, ev barista ekipmanı alan kahve meraklıları ve espresso bazlı içecekleri eğlenceli bir şekilde öğrenmek isteyen herkes için.
 
 📴 İNTERNET GEREKMEZ, REKLAM YOK
 Oyun tamamen cihazında çalışır. Reklam içermez, hesap istemez, kişisel veri toplamaz.
 
 Fincanını al, ilk bloğu koy — bir barista gibi düşünmeyi öğren!
 ```
-(1769 karakter)
+(1935 karakter)
 
-## İngilizce (en-US) çeviri — isteğe bağlı
+## İngilizce (en-US) çeviri — yayında
+Uygulama adı:
+```
+Espresso Blok: Barista Game
+```
 Kısa açıklama:
 ```
 Barista game: learn espresso, latte & cappuccino recipes by stacking blocks
 ```
 Tam açıklama:
 ```
-Espresso Blok is a coffee education game that teaches real barista recipes by stacking blocks. Place espresso, milk, foam, water and toppings in the right order and the right amount, and learn the difference between a latte and a cappuccino by playing instead of memorising.
+Espresso Blok is a barista game and coffee recipe trainer that teaches real barista recipes by stacking blocks. Place espresso, milk, foam, water and toppings in the right order and the right amount, and learn the difference between a latte and a cappuccino by playing instead of memorising.
 
 ☕ HOW TO PLAY
 Read the order, then add blocks from the bottom up. Each block is an ingredient: its height shows the amount and its position shows the recipe step. A short walkthrough on first launch shows you how it works.
 
 📖 37 REAL COFFEE RECIPES
-Single and double espresso, ristretto, lungo, americano, cortado, flat white, latte, cappuccino, latte macchiato, mocha, affogato and iced coffees, each with the measures baristas use: millilitres of milk, shots of espresso and calories.
+Single and double espresso, ristretto, lungo, americano, long black, cortado, flat white, latte, cappuccino, latte macchiato, mocha, affogato and iced coffees, each with the measures baristas use: millilitres of milk, shots of espresso and calories.
 
 🎮 GAME MODES
 • Play: build the order, chain combos, level up
@@ -84,7 +91,7 @@ Runs entirely on your device. No ads, no account, no personal data collected.
 
 (The game's interface is in Turkish.)
 ```
-(1484 karakter)
+(1513 karakter)
 
 ## Ekran görüntüleri (sürüm 1.2)
 `store-assets/screenshots-1.2/` — 6 adet, 1080×1920, başlıklı özellik görselleri:
@@ -135,3 +142,11 @@ https://baltacoins.github.io/baltacoins/privacy/
   gereklilikler getirdiğinden 13+ seçmek süreci basitleştirir)
 - Reklam içeriyor mu: **Hayır**
 - Uygulama içi satın alma: **Hayır**
+
+## Edinme kaynağı takibi (UTM bağlantıları)
+Play Console > Kullanıcı edinme > Edinme raporları'nda kaynak olarak görünür.
+- Uygulama içi paylaşım: `https://play.google.com/store/apps/details?id=com.espressoblok.app&referrer=utm_source%3Duygulama%26utm_medium%3Dpaylasim`
+- Web sitesi: `...&referrer=utm_source%3Dsite%26utm_medium%3Dweb`
+- Instagram profili: `...&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio`
+- Reçete kartı QR: `...&referrer=utm_source%3Dkart%26utm_medium%3Dqr`
+- Kafe masası / stant QR: `...&referrer=utm_source%3Dkafe%26utm_medium%3Dqr%26utm_campaign%3D<kafe-adi>`

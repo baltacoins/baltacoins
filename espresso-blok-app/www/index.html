@@ -1560,6 +1560,7 @@ function evaluateAttempt(id){
         speedEl.classList.toggle('record', isRecord);
       });
       checkNewBadges();
+      maybeAskReview();
     }else{
       liveRegion.textContent = INGREDIENTS[id].label + ' doğru — sırada bir sonraki parça var.';
     }
@@ -2206,8 +2207,10 @@ try{
 <script>
 /* 1.2: ayarlar (tema, paylas, geri bildirim) ve ilk acilis tanitimi */
 (function(){
-var VERSION = '1.2';
+var VERSION = '1.3';
 var STORE_URL = 'https://play.google.com/store/apps/details?id=com.espressoblok.app';
+/* Paylaşılan bağlantı, Play Console'daki edinme raporunda "uygulama_paylasim" kaynağı olarak görünür */
+var SHARE_URL = STORE_URL + '&referrer=utm_source%3Duygulama%26utm_medium%3Dpaylasim';
 var THEME_KEY = 'espressoBlokTheme';
 var OB_KEY = 'espressoBlokOnboarded';
 var root = document.documentElement;
@@ -2257,24 +2260,24 @@ $('appVersion').textContent = VERSION;
 /* ---- paylas ---- */
 var SHARE_TEXT = 'Gerçek espresso tariflerini bloklarla öğreten bir oyun buldum: Espresso Blok ☕';
 function copyLink(){
-  var txt = SHARE_TEXT + ' ' + STORE_URL;
+  var txt = SHARE_TEXT + ' ' + SHARE_URL;
   function done(){ toast('Bağlantı kopyalandı — istediğin yere yapıştırabilirsin.'); }
   if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(txt).then(done, function(){ toast(STORE_URL); });
-  }else{ toast(STORE_URL); }
+    navigator.clipboard.writeText(txt).then(done, function(){ toast(SHARE_URL); });
+  }else{ toast(SHARE_URL); }
 }
 function shareApp(){
   var cap = window.Capacitor;
   try{
     if(cap && cap.isNativePlatform && cap.isNativePlatform() && cap.isPluginAvailable && cap.isPluginAvailable('Share')){
       var Share = (cap.Plugins && cap.Plugins.Share) || cap.registerPlugin('Share');
-      Share.share({ title:'Espresso Blok', text:SHARE_TEXT, url:STORE_URL, dialogTitle:'Espresso Blok\'u paylaş' })
+      Share.share({ title:'Espresso Blok', text:SHARE_TEXT, url:SHARE_URL, dialogTitle:'Espresso Blok\'u paylaş' })
         .catch(function(err){ if(!/cancel/i.test(String(err && err.message))) copyLink(); });
       return;
     }
   }catch(e){}
   if(navigator.share){
-    navigator.share({ title:'Espresso Blok', text:SHARE_TEXT, url:STORE_URL }).catch(function(err){
+    navigator.share({ title:'Espresso Blok', text:SHARE_TEXT, url:SHARE_URL }).catch(function(err){
       if(!err || err.name !== 'AbortError') copyLink();
     });
     return;
@@ -2282,6 +2285,25 @@ function shareApp(){
   copyLink();
 }
 $('setShare').addEventListener('click', shareApp);
+
+/* ---- uygulama içi değerlendirme (Google Play penceresi) ----
+   5. ve 30. doğru tariften sonra birer kez sorulur. Pencereyi gösterip göstermemeye Google karar verir
+   (kota); kullanıcı puan verse de vermese de oyun akışı etkilenmez. */
+var REVIEW_KEY = 'espressoBlokReviewAsked';
+var REVIEW_AT = [5, 30];
+function maybeAskReview(){
+  var asked = parseInt(lsGet(REVIEW_KEY) || '0', 10) || 0;
+  var esik = REVIEW_AT.filter(function(n){ return n > asked && stats.totalCorrect >= n; }).pop();
+  if(!esik) return;
+  lsSet(REVIEW_KEY, String(esik));
+  var cap = window.Capacitor;
+  try{
+    if(cap && cap.isNativePlatform && cap.isNativePlatform() && cap.isPluginAvailable && cap.isPluginAvailable('InAppReview')){
+      var InAppReview = (cap.Plugins && cap.Plugins.InAppReview) || cap.registerPlugin('InAppReview');
+      setTimeout(function(){ InAppReview.requestReview().catch(function(){}); }, 1800);
+    }
+  }catch(e){}
+}
 
 /* ---- geri bildirim ---- */
 $('setFeedback').setAttribute('href', 'mailto:destek@espressoblok.com?subject=' +
