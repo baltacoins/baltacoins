@@ -1560,7 +1560,7 @@ function evaluateAttempt(id){
         speedEl.classList.toggle('record', isRecord);
       });
       checkNewBadges();
-      maybeAskReview();
+      if(window.ebMaybeAskReview) window.ebMaybeAskReview(stats.totalCorrect); // ikinci <script> icinde tanimli
     }else{
       liveRegion.textContent = INGREDIENTS[id].label + ' doğru — sırada bir sonraki parça var.';
     }
@@ -2291,9 +2291,9 @@ $('setShare').addEventListener('click', shareApp);
    (kota); kullanıcı puan verse de vermese de oyun akışı etkilenmez. */
 var REVIEW_KEY = 'espressoBlokReviewAsked';
 var REVIEW_AT = [5, 30];
-function maybeAskReview(){
+window.ebMaybeAskReview = function(totalCorrect){
   var asked = parseInt(lsGet(REVIEW_KEY) || '0', 10) || 0;
-  var esik = REVIEW_AT.filter(function(n){ return n > asked && stats.totalCorrect >= n; }).pop();
+  var esik = REVIEW_AT.filter(function(n){ return n > asked && totalCorrect >= n; }).pop();
   if(!esik) return;
   lsSet(REVIEW_KEY, String(esik));
   var cap = window.Capacitor;
@@ -2303,7 +2303,7 @@ function maybeAskReview(){
       setTimeout(function(){ InAppReview.requestReview().catch(function(){}); }, 1800);
     }
   }catch(e){}
-}
+};
 
 /* ---- geri bildirim ---- */
 $('setFeedback').setAttribute('href', 'mailto:destek@espressoblok.com?subject=' +
