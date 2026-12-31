@@ -890,7 +890,7 @@ var INGREDIENTS = {
   soguk_su:       { label:"Soğuk Su",             meta:"120 ml",  bg:"#B3E5FC", fg:"#0B3B55", amount:120, unit:"ml", group:"ice",
                     fact:"Oda sıcaklığında ya da buzdolabı suyu — Americano'yu sıcak tutmadan inceltir, buzla birlikte serinletir.", kcal:0 },
   vanilya_surubu: { label:"Vanilya Şurubu",       meta:"15 ml",   bg:"#F5DEB3", fg:"#5A4A2A", amount:15,  unit:"ml", group:"garnish",
-                    fact:"Vanilyalı Latte'de sütün üstüne, Caramel Macchiato'da espressonun üstüne eklenir — şuruplar barista dilinde 'pump' ile ölçülür.", kcal:40 },
+                    fact:"Sütün üstüne eklenir, karışınca içeceği tatlandırır — şuruplar barista dilinde 'pump' ile ölçülür.", kcal:40 },
   karamel_sos:    { label:"Karamel Sos",          meta:"10 ml",   bg:"#C68E3F", fg:"#3A2410", amount:10,  unit:"ml", group:"garnish",
                     fact:"Sütün ya da köpüğün üstüne zigzag şeklinde damlatılır — tat kadar görünüm için de eklenen klasik bir kapanış dokunuşu.", kcal:35 },
   esmer_seker:    { label:"Esmer Şeker",          meta:"5 gr",    bg:"#8B5A2B", fg:"#FFFFFF", amount:5,   unit:"gr", group:"garnish",
@@ -938,7 +938,7 @@ var RECIPES = [
   { name:"Ristretto Affogato", parts:["ristretto","kasik_dondurma"], tier:2, cup:{type:"ceramicCup", min:200, max:260} },
   { name:"Lungo Affogato",     parts:["lungo","kasik_dondurma"], tier:2, cup:{type:"ceramicCup", min:200, max:260} },
   { name:"Marocchino",         parts:["espresso","cikolata","kasik_kopuk"], tier:3, cup:{type:"ceramicCup", min:70, max:90} },
-  { name:"Caramel Macchiato",  parts:["espresso","vanilya_surubu","kopuklu_150","karamel_sos"], tier:2, cup:{type:"glassHandle", min:200, max:260} },
+  { name:"Caramel Macchiato",  parts:["espresso","kopuklu_150","vanilya_surubu","karamel_sos"], tier:2, cup:{type:"glassHandle", min:200, max:260} },
   { name:"Iced Americano",     parts:["buz","espresso","soguk_su"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Iced Latte",         parts:["buz","espresso","kremali_150"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Iced Mocha",         parts:["buz","espresso","cikolata","kremali_130"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
@@ -950,7 +950,7 @@ var RECIPES = [
   { name:"Eiskaffee",          parts:["espresso","kremali_150","kasik_dondurma","kasik_krem_santi"], iced:true, tier:3, cup:{type:"glass", min:200, max:260} },
   { name:"Espresso Cubano",    parts:["espresso","esmer_seker"], tier:3, cup:{type:"ceramicCup", min:70, max:90} },
   { name:"Red Eye",            parts:["espresso","filtre_kahve"], tier:3, cup:{type:"ceramicMug", min:300, max:400} },
-  { name:"Black Eye",          parts:["espresso","espresso","filtre_kahve"], tier:3, cup:{type:"ceramicMug", min:300, max:400} }
+  { name:"Black Eye",          parts:["espresso","filtre_kahve","espresso"], tier:3, cup:{type:"ceramicMug", min:300, max:400} }
 ];
 
 /* ---------- Kahveci / Barista / Gurme filtresi (tüm modlar) ---------- */
