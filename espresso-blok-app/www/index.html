@@ -890,9 +890,9 @@ var INGREDIENTS = {
   soguk_su:       { label:"Soğuk Su",             meta:"120 ml",  bg:"#B3E5FC", fg:"#0B3B55", amount:120, unit:"ml", group:"ice",
                     fact:"Oda sıcaklığında ya da buzdolabı suyu — Americano'yu sıcak tutmadan inceltir, buzla birlikte serinletir.", kcal:0 },
   vanilya_surubu: { label:"Vanilya Şurubu",       meta:"15 ml",   bg:"#F5DEB3", fg:"#5A4A2A", amount:15,  unit:"ml", group:"garnish",
-                    fact:"Espressoyla birlikte bardağın dibine eklenir, karışınca tatlandırır — şuruplar barista dilinde 'pump' ile ölçülür.", kcal:40 },
+                    fact:"Vanilyalı Latte'de sütün üstüne, Caramel Macchiato'da espressonun üstüne eklenir — şuruplar barista dilinde 'pump' ile ölçülür.", kcal:40 },
   karamel_sos:    { label:"Karamel Sos",          meta:"10 ml",   bg:"#C68E3F", fg:"#3A2410", amount:10,  unit:"ml", group:"garnish",
-                    fact:"Köpüğün üstüne zigzag şeklinde damlatılır — tat kadar görünüm için de eklenen klasik bir kapanış dokunuşu.", kcal:35 },
+                    fact:"Sütün ya da köpüğün üstüne zigzag şeklinde damlatılır — tat kadar görünüm için de eklenen klasik bir kapanış dokunuşu.", kcal:35 },
   esmer_seker:    { label:"Esmer Şeker",          meta:"5 gr",    bg:"#8B5A2B", fg:"#FFFFFF", amount:5,   unit:"gr", group:"garnish",
                     fact:"Küba kahvesinin imzası — espressoyla birlikte sertçe çırpılınca üstte tatlı, köpüklü bir 'espuma' tabakası oluşturur.", kcal:20 },
   filtre_kahve:   { label:"Filtre Kahve",         meta:"150 ml",  bg:"#5C4033", fg:"#FFFFFF", amount:150, unit:"ml", group:"milk",
@@ -945,8 +945,8 @@ var RECIPES = [
   { name:"Iced Flat White",    parts:["buz","espresso","espresso","duz_sut"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Freddo Espresso",    parts:["buz","espresso"], iced:true, tier:3, cup:{type:"glass", min:300, max:400} },
   { name:"Freddo Cappuccino",  parts:["buz","espresso","kasik_kopuk"], iced:true, tier:3, cup:{type:"glass", min:300, max:400} },
-  { name:"Vanilyalı Latte",    parts:["vanilya_surubu","espresso","kremali_150"], tier:2, cup:{type:"glass", min:300, max:400} },
-  { name:"Karamelli Latte",    parts:["karamel_sos","espresso","kremali_150"], tier:2, cup:{type:"glass", min:300, max:400} },
+  { name:"Vanilyalı Latte",    parts:["espresso","kremali_150","vanilya_surubu"], tier:2, cup:{type:"glass", min:300, max:400} },
+  { name:"Karamelli Latte",    parts:["espresso","kremali_150","karamel_sos"], tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Eiskaffee",          parts:["espresso","kremali_150","kasik_dondurma","kasik_krem_santi"], iced:true, tier:3, cup:{type:"glass", min:200, max:260} },
   { name:"Espresso Cubano",    parts:["espresso","esmer_seker"], tier:3, cup:{type:"ceramicCup", min:70, max:90} },
   { name:"Red Eye",            parts:["espresso","filtre_kahve"], tier:3, cup:{type:"ceramicMug", min:300, max:400} },
@@ -2207,7 +2207,7 @@ try{
 <script>
 /* 1.2: ayarlar (tema, paylas, geri bildirim) ve ilk acilis tanitimi */
 (function(){
-var VERSION = '1.3';
+var VERSION = '1.4';
 var STORE_URL = 'https://play.google.com/store/apps/details?id=com.espressoblok.app';
 /* Paylaşılan bağlantı, Play Console'daki edinme raporunda "uygulama_paylasim" kaynağı olarak görünür */
 var SHARE_URL = STORE_URL + '&referrer=utm_source%3Duygulama%26utm_medium%3Dpaylasim';
