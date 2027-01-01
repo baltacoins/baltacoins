@@ -869,6 +869,8 @@ var INGREDIENTS = {
                     fact:"Süt buharla köpürtülüp mikro-köpük dokusuna getirilir — espressonun üstünde hacim oluşturur.", kcal:75 },
   kopuklu_180:    { label:"Köpüklü Süt",          meta:"180 ml",  bg:"#4682B4", fg:"#FFFFFF", amount:180, unit:"ml", group:"milk",
                     fact:"Aynı köpüklü süt, daha yüksek hacimde — espressoyu ince bir iz halinde ortada bırakır.", kcal:90 },
+  soguk_kopuklu_100:{ label:"Soğuk Köpüklü Süt", meta:"100 ml", bg:"#6CA6CD", fg:"#08222F", amount:100, unit:"ml", group:"milk",
+                    fact:"Soğuk süt buharsız çırpılarak köpürtülür — buzlu espressonun üstünde kalın, serin bir katman oluşturur.", kcal:50 },
   kremali_60:     { label:"Kremalı Süt",          meta:"60 ml",   bg:"#0000CD", fg:"#FFFFFF", amount:60,  unit:"ml", group:"milk",
                     fact:"Süt, köpük yerine kadifemsi bir krema dokusuna çekilir — daha yoğun ve pürüzsüz bir hissiyat.", kcal:40 },
   kremali_130:    { label:"Kremalı Süt",          meta:"130 ml",  bg:"#0000CD", fg:"#FFFFFF", amount:130, unit:"ml", group:"milk",
@@ -944,7 +946,7 @@ var RECIPES = [
   { name:"Iced Mocha",         parts:["buz","espresso","cikolata","kremali_130"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Iced Flat White",    parts:["buz","espresso","espresso","duz_sut"], iced:true, tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Freddo Espresso",    parts:["buz","espresso"], iced:true, tier:3, cup:{type:"glass", min:300, max:400} },
-  { name:"Freddo Cappuccino",  parts:["buz","espresso","kasik_kopuk"], iced:true, tier:3, cup:{type:"glass", min:300, max:400} },
+  { name:"Freddo Cappuccino",  parts:["buz","espresso","soguk_kopuklu_100"], iced:true, tier:3, cup:{type:"glass", min:300, max:400} },
   { name:"Vanilyalı Latte",    parts:["espresso","kremali_150","vanilya_surubu"], tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Karamelli Latte",    parts:["espresso","kremali_150","karamel_sos"], tier:2, cup:{type:"glass", min:300, max:400} },
   { name:"Eiskaffee",          parts:["espresso","kremali_150","kasik_dondurma","kasik_krem_santi"], iced:true, tier:3, cup:{type:"glass", min:200, max:260} },
@@ -2207,7 +2209,7 @@ try{
 <script>
 /* 1.2: ayarlar (tema, paylas, geri bildirim) ve ilk acilis tanitimi */
 (function(){
-var VERSION = '1.4';
+var VERSION = '1.4.1';
 var STORE_URL = 'https://play.google.com/store/apps/details?id=com.espressoblok.app';
 /* Paylaşılan bağlantı, Play Console'daki edinme raporunda "uygulama_paylasim" kaynağı olarak görünür */
 var SHARE_URL = STORE_URL + '&referrer=utm_source%3Duygulama%26utm_medium%3Dpaylasim';
